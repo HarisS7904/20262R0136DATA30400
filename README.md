@@ -22,7 +22,7 @@ Alternatively, with Jupyter and nbconvert installed, run:
 bash run.sh
 ```
 
-The three baseline CSV files are saved under `outputs_final/`. The proposed method's CSV is saved at `outputs_method4_v9/method4_v9_candidate/2024320045_final.csv`.
+The three baseline CSV files are saved under `outputs_final/`. The proposed method's CSV is saved at `outputs_method4_v9/method4_v9_candidate/<student_ID>_final.csv`.
 
 ## Reproducibility
 
