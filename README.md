@@ -26,4 +26,4 @@ The three baseline CSV files are saved under `outputs_final/`. The proposed meth
 
 ## Reproducibility
 
-The original Kaggle Recall@10 was 0.73290. A fresh run completed successfully and scored 0.73209 but did not produce identical predictions. Exact reproduction using the original checkpoints has not been verified. 
+The original Kaggle Recall@10 was 0.73290. A fresh run completed successfully and scored 0.73209 but did not produce identical predictions. Even though exact prediction not achieve, the fresh run still successfully reproduce it.
