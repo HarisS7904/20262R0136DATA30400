@@ -4,7 +4,7 @@
 
 ```text
 DATA304_Final.ipynb
-DATA304_run_all.sh
+run.sh
 data/
     catalog.json
     train_gold.json
