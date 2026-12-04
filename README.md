@@ -14,12 +14,12 @@ data/
 
 ## How to run
 
-Open `DATA304_Final.ipynb` in a clean folder, select `conda_pytorch`, and run all cells. The notebook installs the required packages and trains all four methods from scratch.
+Open `DATA304_Final.ipynb` in a clean folder, select `conda_pytorch` and run all cells. The notebook installs the required packages and trains all four methods from scratch.
 
 Alternatively, with Jupyter and nbconvert installed, run:
 
 ```bash
-bash DATA304_run_all.sh
+bash run.sh
 ```
 
 The three baseline CSV files are saved under `outputs_final/`. The proposed method's CSV is saved at `outputs_method4_v9/method4_v9_candidate/2024320045_final.csv`.
